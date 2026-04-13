@@ -23,7 +23,7 @@ export default function MainNav() {
       <Container fluid className="nav-container">
         <Nav className="nav-left">
           <Navbar.Brand as="span" className="nav-name">
-            Ishraq's Book App
+            Ishraq Book App
           </Navbar.Brand>
 
           <Link href="/about" className="nav-custom-link">
